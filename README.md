@@ -2,6 +2,8 @@
 
 A holographic 3D workspace you control with your hands through a webcam. Hand tracking runs in the browser, and the gesture models are trained from scratch on our own landmark data.
 
+**Try it:** [gestur3d-studio.vercel.app](https://gestur3d-studio.vercel.app) (desktop Chrome, Edge or Arc, with a webcam)
+
 **Status:** Milestone 3 is done; Milestone 4 (modes and Practice) is in progress.
 
 ## Features
